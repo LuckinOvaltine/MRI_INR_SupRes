@@ -1,0 +1,13 @@
+/data/
+/third_party/
+/course_proj/
+/Microsoft.PowerShell.Core/
+.env
+.env.*
+*.pt
+*.pth
+*.pkl
+*.nii
+*.nii.gz
+__pycache__/
+*.py[cod]
