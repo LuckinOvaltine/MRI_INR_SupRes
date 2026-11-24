@@ -12,6 +12,8 @@ Start: 2026-11-19. The user has three weeks and plans to implement the work solo
 
 ## Data, source and execution
 
+Formal E1 on 4090: from the project root run `CUDA_VISIBLE_DEVICES=4 bash scripts/formal_e1.sh cnn --resume` (or select a free GPU and replace cnn with arssr). Never start a second writer for an active arm. Per-arm plans, epoch validation, best/latest checkpoints and detached launch logs live under `data/runs/e1_formal_v1/<model>/`. Resume restarts after the last completed epoch; reconstruct the fixed representative case with `CUDA_VISIBLE_DEVICES=4 bash scripts/formal_e1.sh cnn --reconstruct IXI484 --checkpoint best`. Visual acceptance uses the previously chosen IXI484/IXI491 views, not the held-out test set.
+
 - IXI: https://brain-development.org/ixi-dataset/ (CC BY-SA 3.0). `scripts/fetch_ixi.sh` resumes the official T1 tar in `data/cache/ixi`, validates the volumes, preserves originals in `data/raw/IXI/T1`, and writes `data/processed/IXI/t1_inventory.csv` only after a complete pass. A `t1_first_N.csv` is an archive-order development inventory, not a random cohort or split.
 - ArSSR: https://github.com/iwuqing/ArSSR at `7e10fe0117efda7091d7ecda45c34a7202439642`. `third_party/ArSSR` contains the verified Python sources and upstream Readme (a source snapshot, not a Git checkout); `data/weights/ArSSR/ArSSR_ResCNN.pkl` is the verified HCP ResCNN checkpoint. See the run JSON for hashes. Preserve attribution in the paper and verify distribution permissions before packaging third-party files.
 - Windows uses the existing SSH alias `4090`; no credentials in this project. Check status, choose a free card, then run from any terminal with this SSH alias:
