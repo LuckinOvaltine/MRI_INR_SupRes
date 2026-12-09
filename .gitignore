@@ -11,3 +11,5 @@
 *.nii.gz
 __pycache__/
 *.py[cod]
+
+/paper-overleaf/

@@ -1,1 +1,4 @@
 *.sh text eol=lf
+*.py text eol=lf
+configs/*.csv text eol=lf
+configs/*.txt text eol=lf

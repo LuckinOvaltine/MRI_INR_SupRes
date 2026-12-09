@@ -1,0 +1,23 @@
+subject,series,shape,file_spacing_mm,has_json,member
+sub-0011,acq-highres,150x448x448,0.9x0.4911x0.4911,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0011/anat/sub-0011_acq-highres_T1w.nii.gz
+sub-0011,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0011/anat/sub-0011_acq-lowres_T1w.nii.gz
+sub-0015,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0015/anat/sub-0015_acq-highres_T1w.nii.gz
+sub-0015,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0015/anat/sub-0015_acq-lowres_T1w.nii.gz
+sub-0023,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0023/anat/sub-0023_acq-highres_T1w.nii.gz
+sub-0023,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0023/anat/sub-0023_acq-lowres_T1w.nii.gz
+sub-0025,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0025/anat/sub-0025_acq-highres_T1w.nii.gz
+sub-0025,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0025/anat/sub-0025_acq-lowres_T1w.nii.gz
+sub-0027,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0027/anat/sub-0027_acq-highres_T1w.nii.gz
+sub-0027,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0027/anat/sub-0027_acq-lowres_T1w.nii.gz
+sub-0035,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0035/anat/sub-0035_acq-highres_T1w.nii.gz
+sub-0035,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0035/anat/sub-0035_acq-lowres_T1w.nii.gz
+sub-0046,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0046/anat/sub-0046_acq-highres_T1w.nii.gz
+sub-0046,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0046/anat/sub-0046_acq-lowres_T1w.nii.gz
+sub-0047,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0047/anat/sub-0047_acq-highres_T1w.nii.gz
+sub-0047,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0047/anat/sub-0047_acq-lowres_T1w.nii.gz
+sub-0048,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0048/anat/sub-0048_acq-highres_T1w.nii.gz
+sub-0048,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0048/anat/sub-0048_acq-lowres_T1w.nii.gz
+sub-0064,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0064/anat/sub-0064_acq-highres_T1w.nii.gz
+sub-0064,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0064/anat/sub-0064_acq-lowres_T1w.nii.gz
+sub-0066,acq-highres,448x448x156,0.4911x0.4911x1,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0066/anat/sub-0066_acq-highres_T1w.nii.gz
+sub-0066,acq-lowres,160x160x31,1.375x1.375x5,True,v5 Paired 64mT and 3T Brain MRI Scans of Healthy Subjects for Neuroimaging Research/Data/3T data/sub-0066/anat/sub-0066_acq-lowres_T1w.nii.gz

@@ -1,0 +1,47 @@
+{
+  "archive": "https://zenodo.org/records/5035757/files/sourcedata.tar",
+  "files": {
+    "sub-01_ses-06_T1w.json": {
+      "member": "sourcedata/sub-01/ses-06/anat/sub-01_ses-06_T1w.json",
+      "md5": "40c5a5b3fcf3c88dc1747be45575b27e",
+      "bytes": 748
+    },
+    "sub-01_ses-06_T1w.nii.gz": {
+      "member": "sourcedata/sub-01/ses-06/anat/sub-01_ses-06_T1w.nii.gz",
+      "md5": "32d84187dbb6c5e10ececc5fb0ae840d",
+      "bytes": 53579454,
+      "native_shape": [
+        352,
+        416,
+        416
+      ],
+      "native_spacing_mm": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "role": "acquired_HR"
+    },
+    "sub-01_ses-07_T1w.gz": {
+      "member": "sourcedata/sub-01/ses-07/anat/sub-01_ses-07_T1w.gz",
+      "md5": "a6af5223e299aca0c4af6f923c4f7d02",
+      "bytes": 8389194,
+      "native_shape": [
+        176,
+        256,
+        256
+      ],
+      "native_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "role": "acquired_LR"
+    },
+    "sub-01_ses-07_T1w.json": {
+      "member": "sourcedata/sub-01/ses-07/anat/sub-01_ses-07_T1w.json",
+      "md5": "5dc208b23d9e55e7477c557f12dfdab2",
+      "bytes": 745
+    }
+  }
+}
