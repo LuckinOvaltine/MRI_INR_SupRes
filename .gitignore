@@ -13,3 +13,5 @@ __pycache__/
 *.py[cod]
 
 /paper-overleaf/
+
+/AGENTS.md
